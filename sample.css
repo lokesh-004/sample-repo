@@ -1,0 +1,22 @@
+.square{
+    height: 120px;
+    width:120px;
+    background-color: red;
+    margin-bottom: 20px ;
+    animation: move 2s linear ;
+}
+@keyframes move {
+    from{
+        height: 150px;
+    }
+    to{
+        height: 300px;
+    }
+}
+
+#rect{
+    height:120px;
+    width:120px;
+    background-color:green;
+    border-radius: 50%;
+}
